@@ -1,1 +1,1 @@
-![Uygulama-Demo](https://github.com/NisanurBulut/TadimAPP/blob/master/README.md)
+![Uygulama-Demo](https://github.com/NisanurBulut/TadimAPP/blob/master/src/assets/Trailer/anaEkran.gif)
